@@ -51,6 +51,12 @@ Thank you everyone for checking out the video, if you haven't it explains code i
 8. Run the program
 	- The executables will be located in the build folder
 
+## Building on Linux
+
+``` sh
+sudo apt install libglm-dev libglfw3-dev libopengl-dev libglew-dev
+```
+
 ## **How the code works:**
 for 2D: simple, just run 2D_lensing.cpp with the nessesary dependencies installed.
 
